@@ -1,0 +1,6 @@
+{
+  "name": "ZUMA",
+  "description": "ZUMA — Raw artisanal honey, strained by hand and poured the same day.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
